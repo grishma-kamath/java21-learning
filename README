@@ -1,0 +1,10 @@
+# Java 21 + Spring Boot + AI Learning Journey
+
+Building towards a production-grade AI fraud detection system (PayGuard).
+
+## Progress
+- [x] Phase 1: JDK 21, IntelliJ, Git, Java 21 Records + Sealed Classes
+- [ ] Phase 2: Spring Boot 3 REST APIs
+- [ ] Phase 3: Kafka + Redis
+- [ ] Phase 4: Spring AI + RAG
+- [ ] Phase 5: PayGuard — AI Fraud Detection System
